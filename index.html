@@ -4,38 +4,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#17112f">
+<meta name="theme-color" content="#25134b">
 <title>Arjun Entertainment</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f5f3fa;color:#211b35;font-family:Arial,sans-serif}
-header{background:linear-gradient(135deg,#24134d,#7138c9);color:white;padding:25px 18px 30px;border-radius:0 0 25px 25px}
-.logo{font-size:27px;font-weight:bold}
-header p{color:#e6dafa;margin-bottom:0}
-.search{width:100%;padding:14px;border:0;border-radius:12px;margin-top:22px;font-size:16px}
-nav{display:flex;gap:9px;overflow-x:auto;padding:16px 12px}
-nav button{border:0;background:white;padding:11px 16px;border-radius:20px;white-space:nowrap}
+body{margin:0;background:#f6f4fb;color:#251b39;font-family:Arial,sans-serif}
+header{background:linear-gradient(135deg,#241044,#7739c8);color:white;padding:25px 18px 24px;border-radius:0 0 25px 25px}
+.brand{font-size:25px;font-weight:bold}
+header p{color:#e6d9ff}
+.search{width:100%;padding:14px;border:0;border-radius:12px;font-size:15px}
+nav{display:flex;gap:9px;overflow:auto;padding:15px 12px}
+nav button{border:0;padding:11px 16px;border-radius:25px;background:white;white-space:nowrap;color:#35234d}
 nav button.active{background:#7138c9;color:white}
-main{padding:10px 15px}
+main{padding:5px 14px 30px}
 h2{font-size:20px}
-.card{background:white;border-radius:17px;padding:17px;margin-bottom:14px;box-shadow:0 3px 12px #24134d12}
+.welcome{background:linear-gradient(120deg,#7138c9,#a16ae5);color:white;padding:20px;border-radius:18px;margin:8px 0 20px}
+.welcome h2{font-size:23px;margin:0 0 8px}
+.welcome p{margin:0;line-height:1.6}
+.card{background:white;padding:17px;border-radius:17px;margin:13px 0;box-shadow:0 3px 13px #24134d12}
 .emoji{font-size:35px}
+.tag{font-size:12px;color:#7138c9;font-weight:bold}
 .card h3{margin:8px 0}
-.card p{line-height:1.7;color:#625c70}
-.tag{color:#7138c9;font-size:12px;font-weight:bold}
-footer{text-align:center;padding:25px;color:#777}
+.card p{line-height:1.7;color:#625b70}
+.video{width:100%;border-radius:12px;margin-top:10px}
+.link{display:inline-block;background:#7138c9;color:white;text-decoration:none;padding:11px 16px;border-radius:10px}
+.empty{text-align:center;padding:25px;color:#777}
+footer{background:#241044;color:white;text-align:center;padding:25px;line-height:2}
 </style>
 </head>
 <body>
-
 <header>
-<div class="logo">🎭 Arjun Entertainment</div>
+<div class="brand">🎭 Arjun Entertainment</div>
 <p>हाँसौँ, रमाऔँ र नयाँ कुरा सिकौँ ❤️</p>
-<input class="search" id="search" placeholder="🔍 आफ्नो मनपर्ने कुरा खोज्नुहोस्...">
+<input class="search" id="search" placeholder="🔍 जोक्स, कथा, भिडियो खोज्नुहोस्...">
 </header>
 
 <nav id="nav">
-<button class="active" data-cat="सबै">सबै</button>
+<button class="active" data-cat="सबै">🏠 सबै</button>
 <button data-cat="जोक्स">😂 जोक्स</button>
 <button data-cat="कथा">📖 कथा</button>
 <button data-cat="विचार">💡 विचार</button>
@@ -43,7 +48,12 @@ footer{text-align:center;padding:25px;color:#777}
 </nav>
 
 <main>
-<h2>🌟 हाम्रो विशेष सामग्री</h2>
+<div class="welcome">
+<h2>स्वागत छ! ❤️</h2>
+<p>तपाईंको आफ्नै नेपाली मनोरञ्जन संसार। नयाँ कथा, रमाइला जोक्स र रोचक भिडियोहरू हेर्नुहोस्।</p>
+</div>
+
+<h2>🌟 विशेष सामग्री</h2>
 <div id="posts">
 
 <div class="card" data-cat="जोक्स">
@@ -56,7 +66,7 @@ footer{text-align:center;padding:25px;color:#777}
 
 <div class="card" data-cat="कथा">
 <div class="emoji">📖</div>
-<div class="tag">नेपाली पारिवारिक कथा</div>
+<div class="tag">पारिवारिक कथा</div>
 <h3>सासू र बुहारीको कथा</h3>
 <p>एउटा परिवारमा सासू र बुहारीबीच सधैँ झगडा हुन्थ्यो। तर एक दिन यस्तो घटना भयो, जसले सबैको सोच बदलिदियो...</p>
 </div>
@@ -65,48 +75,68 @@ footer{text-align:center;padding:25px;color:#777}
 <div class="emoji">💡</div>
 <div class="tag">जीवन उपयोगी विचार</div>
 <h3>सफलताको रहस्य</h3>
-<p>सपना देख्नु मात्र ठूलो कुरा होइन, सपनालाई पूरा गर्न हरेक दिन सानो प्रयास गर्नु नै सफलताको बाटो हो।</p>
+<p>सपना देख्नु मात्र ठूलो कुरा होइन। सपनालाई पूरा गर्न हरेक दिन सानो प्रयास गर्नु नै सफलताको बाटो हो।</p>
 </div>
 
 <div class="card" data-cat="भिडियो">
 <div class="emoji">🎬</div>
-<div class="tag">मनोरञ्जन भिडियो</div>
-<h3>हाम्रा नयाँ भिडियोहरू</h3>
-<p>यहाँ Arjun Entertainment का नयाँ भिडियोहरू राखिनेछन्। चाँडै आउँदैछन्!</p>
+<div class="tag">Facebook भिडियो</div>
+<h3>हाम्रा Facebook भिडियोहरू</h3>
+<p>हाम्रा नयाँ भिडियोहरू हेर्न Facebook खोल्नुहोस्।</p>
+<a class="link" href="https://www.facebook.com/" target="_blank">Facebook खोल्नुहोस् ▶</a>
+</div>
+
+<div class="card" data-cat="भिडियो">
+<div class="emoji">▶️</div>
+<div class="tag">YouTube भिडियो</div>
+<h3>हाम्रा YouTube भिडियोहरू</h3>
+<p>हाम्रा मनोरञ्जनात्मक भिडियोहरू YouTube मा हेर्नुहोस्।</p>
+<a class="link" href="https://www.youtube.com/" target="_blank">YouTube खोल्नुहोस् ▶</a>
+</div>
+
+<div class="card" data-cat="भिडियो">
+<div class="emoji">📱</div>
+<div class="tag">नयाँ भिडियो</div>
+<h3>मोबाइलबाट भिडियो Upload</h3>
+<p>आफ्नो भिडियो थप्ने सुविधा चाँडै उपलब्ध हुनेछ।</p>
 </div>
 
 </div>
+<div id="empty" class="empty" hidden>माफ गर्नुहोस्, सामग्री भेटिएन।</div>
 </main>
 
 <footer>
-❤️ Arjun Entertainment<br>
-तपाईंको मनोरञ्जन, हाम्रो सिर्जना।
+<strong>🎭 Arjun Entertainment</strong><br>
+तपाईंको मनोरञ्जन, हाम्रो सिर्जना ❤️<br>
+© 2026 Arjun Entertainment
 </footer>
 
 <script>
+let category="सबै";
 const buttons=document.querySelectorAll("nav button");
 const cards=document.querySelectorAll(".card");
 const search=document.getElementById("search");
-let category="सबै";
 
-function filterPosts(){
-const q=search.value.toLowerCase();
+function filter(){
+let count=0;
 cards.forEach(card=>{
-const matchCat=category==="सबै"||card.dataset.cat===category;
-const matchText=card.innerText.toLowerCase().includes(q);
-card.style.display=matchCat&&matchText?"block":"none";
+let cat=category==="सबै"||card.dataset.cat===category;
+let q=card.innerText.toLowerCase().includes(search.value.toLowerCase());
+let show=cat&&q;
+card.style.display=show?"block":"none";
+if(show)count++;
 });
+document.getElementById("empty").hidden=count!==0;
 }
 buttons.forEach(btn=>{
-btn.onclick=()=>{
+btn.addEventListener("click",()=>{
 buttons.forEach(b=>b.classList.remove("active"));
 btn.classList.add("active");
 category=btn.dataset.cat;
-filterPosts();
-};
+filter();
 });
-search.addEventListener("input",filterPosts);
+});
+search.addEventListener("input",filter);
 </script>
-
 </body>
 </html>
